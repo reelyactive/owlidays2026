@@ -6,6 +6,8 @@ Source code and developer documentation for the [2026 reelyActive Owl-iday Speci
 - BLE/WiFi Gateway using XIAO ESP32-C5
 - Laptop running Pareto Anywhere open source IoT middleware
 
+![2026 Owliday Special Architecture Overview](https://reelyactive.github.io/owlidays2026/images/architecture.png)
+
 
 Wireless Machine Vision
 -----------------------
@@ -14,11 +16,19 @@ The neural network and embedded software for the XIAO ESP32-S3 Sense is develope
 
 Follow the detailed steps (in French) to program the XIAO ESP32-S3 (with OV3660 sensor).
 
+![2026 Owliday Special XIAO ESP32-S3 Sense](https://reelyactive.github.io/owlidays2026/images/xiao-esp32-s3-sense.png)
+
+The neural network is tuned to detect Mrs. Owliday, either on a computer display or a colour print of her likeness:
+
+![Mrs. Owliday cutout](https://reelyactive.github.io/owlidays2026/images/mrs-owliday-cutout.png)
+
 
 BLE/WiFi Gateway
 ----------------
 
 The embedded software for the XIAO ESP32-C5 is a single file, written in MicroPython: [micropython/udp_raddec_forwarder.py](./micropython/udp_raddec_forwarder.py).  The program's function is simple.  It connects to a WiFi network and listens for Bluetooth Low Energy advertising packets.  Each packet is converted into a binary [raddec](https://github.com/reelyactive/raddec) and forwarded in a UDP packet over WiFi to the laptop.
+
+![2026 Owliday Special XIAO ESP32-C5](https://reelyactive.github.io/owlidays2026/images/xiao-esp32-c5.png)
 
 ### Installing Micropython on XIAO ESP32-C5
 
@@ -77,6 +87,8 @@ Laptop
 - [Run Pareto Anywhere using Docker Desktop](https://reelyactive.github.io/diy/pareto-anywhere-docker-desktop/)
 
 Once installed and running, Pareto Anywhere will listen for UDP packets on port 50001, so the raddecs relayed by the XIAO ESP32-C5 should automatically be received and processed.  Browse to [localhost:3001](http://localhost:3001) where Pareto Anywhere is running to confirm via the Web Apps and/or APIs that data is indeed received.
+
+![2026 Owliday Special Pareto Anywhere Apps](https://reelyactive.github.io/owlidays2026/images/pareto-anywhere-apps.png)
 
 
 Contributing
