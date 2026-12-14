@@ -34,7 +34,7 @@ Once confirmed that the board is connected, erase the flash:
 
     esptool erase-flash
 
-Download [MicroPython for the XIAO ESP32-C5]([SEEED_XIAO_ESP32C5](https://micropython.org/download/SEEED_XIAO_ESP32C5/)) and write the image to the board as follows, using the corresponding version in the file name:
+Download [MicroPython for the XIAO ESP32-C5](https://micropython.org/download/SEEED_XIAO_ESP32C5/) and write the image to the board as follows, using the corresponding version in the file name:
 
     esptool write-flash 0x2000 SEEED_XIAO_ESP32C5-20260824-v1.29.0.bin
 
