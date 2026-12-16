@@ -90,6 +90,12 @@ Once installed and running, Pareto Anywhere will listen for UDP packets on port 
 
 ![2026 Owliday Special Pareto Anywhere Apps](https://reelyactive.github.io/owlidays2026/images/pareto-anywhere-apps.png)
 
+For a streamlined demo, continue running Pareto Anywhere on `localhost:3001` and browse to [reelyactive.github.io/owlidays2026](https://reelyactive.github.io/owlidays2026/) which will automatically connect and display the Mrs. Owliday counts, as well as the number of ambient devices and raddec/s stats.
+
+![2026 Owliday Special Web App](https://reelyactive.github.io/owlidays2026/images/owlidays-2026-screenshot.png)
+
+The web app source code can be found in the [gh-pages branch](https://github.com/reelyactive/owlidays2026/tree/gh-pages) of this repo, and information about the Digital Trust for Places and Routines (DTPR) iconography can be found at [dtpr.io](https://dtpr.io/).
+
 
 Contributing
 ------------
